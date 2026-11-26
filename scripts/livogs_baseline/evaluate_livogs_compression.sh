@@ -15,6 +15,17 @@
 
 DATASET_NAME="HiFi4G_Dataset"
 SEQUENCE_NAME="4K_Actor1_Greeting"
+
+SEQUENCE_NAMES=(
+    "4K_Actor1_Greeting"
+    "4K_Actor2_Dancing"
+    "4K_Actor3_Violin"
+    "4K_Actor4_Dancing"
+    "4K_Actor5_Oil-paper_Umbrella"
+    "4K_Actor6_Changing_Clothes"
+    "4K_Actor7_Nunchaku"
+)
+
 RESOLUTION=2
 
 START_FRAME=0
